@@ -27,7 +27,7 @@ _Prerequisites: The `build` directory has to exist to store the file `build/upda
 
 #### 2. Update release version
  
-- Update the version number in `gradle.properties` for the release, for example, `2.3.0.M1`, `2.3.0.RC1`, `2.3.0.RELEASE` 
+- Update the version number in `gradle.properties` for the release, for example, `2.4.0-M1`, `2.4.0-RC1`, `2.3.0.RELEASE` 
 
 #### 3. Build Locally
 
@@ -48,8 +48,8 @@ _Prerequisites: The `build` directory has to exist to store the file `build/upda
 
 - Tag the release and then push the tag
 ```
-git tag 5.3.0.RC1
-git push origin 5.3.0.RC1
+git tag 2.4.0-RC1
+git push origin 2.4.0-RC1
 ```
 
 #### 6. Update to next development version
@@ -70,7 +70,7 @@ java -jar github-release-notes-generator.jar \
     --releasenotes.github.repository=spring-security-oauth2-boot \
     $MILESTONE release-notes
 ```
-Note that `$MILESTONE` is something like `2.2.1` or `2.3.0.M1`. This will create a file on your filesystem called `release-notes`.
+Note that `$MILESTONE` is something like `2.2.1` or `2.4.0-M1`. This will create a file on your filesystem called `release-notes`.
 
 - Copy the release notes to your clipboard (your mileage may vary with the following command)
 ```
