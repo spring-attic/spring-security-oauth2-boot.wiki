@@ -54,7 +54,7 @@ git push origin 2.4.0-RC1
 
 #### 6. Update to next development version
  
-- Update release version to next `BUILD-SNAPSHOT` version and then push
+- Update release version to next `-SNAPSHOT` version and then push
 
 #### 7. Update Release Notes on GitHub
 
